@@ -9,6 +9,10 @@ both share the same ducts with the heat pump designed to be put on top of an oil
 we also have a pre warmer in between the 2 units
 (a copper coil that is an open circuit to a hot water tank that the heater is bad but has a pressure release valve and works well as a pre warming tank)
 
+one day we may change the heat coils to a thermostatic generator such as the heat piggy ( https://www.officialpiggypower.com/product-page/piggypower-cell-250 )
+
+
+
 the reason for design is the relay on my woodstove thermostat broke…
 
 
