@@ -4,6 +4,11 @@ DROLET Tundra II EPA Wood Furnace - with Hot Air Plenum, High Efficiency
 
 and a fairly large heat pump installed together for a heating a cooling system.
 
+both share the same ducts with the heat pump designed to be put on top of an oil furnace.
+
+we also have a pre warmer in between the 2 units
+(a copper coil that is an open circuit to a hot water tank that the heater is bad but has a pressure release valve and works well as a pre warming tank)
+
 the reason for design is the relay on my woodstove thermostat broke…
 
 
