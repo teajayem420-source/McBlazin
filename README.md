@@ -1,3 +1,12 @@
+this is a thermostat app for 
+
+DROLET Tundra II EPA Wood Furnace - with Hot Air Plenum, High Efficiency
+
+and a fairly large heat pump installed together for a heating a cooling system.
+
+the reason for design is the relay on my woodstove thermostat broke…
+
+
 [README.md](https://github.com/user-attachments/files/35704865/README.md)
 # Thermostat with 1, 2 or 3 zones (ESP32-S3 Mini)
 
